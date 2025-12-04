@@ -102,3 +102,5 @@ env/
 # Testing infrastructure (contains sensitive credentials)
 tests/
 credentials.json
+note.md
+confluent.exe
